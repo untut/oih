@@ -1,0 +1,159 @@
+$bg: #f8f5ef;
+$text: #39352f;
+$accent: #cebad1;
+
+@mixin mobile {
+    @media (max-width: 768px) {
+        @content;
+    }
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+[hidden] { display: none !important; }
+
+body {
+    margin: 0;
+    background-color: $bg;
+    color: $text;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+}
+
+button {
+    font: inherit;
+    color: $text;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+a { color: $text; text-decoration: none; }
+
+.header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+    position: relative;
+    z-index: 1;
+}
+
+.navigation {
+    display: flex;
+    gap: 30px;
+
+    @include mobile {
+        display: none;
+        order: 1;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+
+        &.open { display: flex; }
+    }
+}
+
+.burger {
+    display: none;
+
+    @include mobile { display: block; }
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 30px;
+    border-radius: 30px;
+    background-color: $accent;
+    font-weight: bold;
+
+    &:hover { opacity: 0.8; }
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    overflow: hidden;
+
+    img {
+        width: 55%;
+        max-height: 900px;
+        object-fit: contain;
+        transform: translateX(-10%) rotate(20deg);
+    }
+
+    h1 {
+        font-size: 48px;
+        font-weight: normal;
+        margin: 0;
+    }
+
+    @include mobile {
+        flex-direction: column;
+        text-align: center;
+        padding: 0 20px;
+
+        img {
+            width: 90%;
+            transform: rotate(10deg);
+        }
+
+        h1 { font-size: 34px; }
+    }
+}
+
+.catalog {
+    padding: 60px 30px;
+    text-align: center;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 80px;
+    place-items: center;
+    max-width: 900px;
+    margin: 0 auto;
+
+    @include mobile { grid-template-columns: 1fr; }
+}
+
+.picture {
+    width: 200px;
+    height: 200px;
+    overflow: hidden;
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+.footer {
+    padding: 20px;
+    text-align: center;
+    border-top: 1px solid $accent;
+}
+
+.footer-columns {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+
+    h3 { margin: 0 0 8px; }
+    p { margin: 4px 0; }
+
+    @include mobile { flex-direction: column; }
+}
+
+.copyright {
+    margin: 25px 0 0;
+    font-size: 16px;
+    opacity: 0.6;
+}

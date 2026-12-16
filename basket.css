@@ -1,0 +1,131 @@
+.basket-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.order {
+  flex: 1;
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0 15px 40px;
+}
+.order h1 {
+  text-align: center;
+  font-weight: 500;
+  font-size: 44px;
+}
+
+.order-box {
+  background: white;
+  border-radius: 24px;
+  padding: 24px;
+}
+.order-box ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.order-box li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px solid #ebe4dc;
+}
+.order-box li img {
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+.order-box li strong {
+  min-width: 70px;
+  text-align: right;
+}
+.order-box .info {
+  flex: 1;
+}
+.order-box .info h3, .order-box .info p {
+  margin: 0;
+}
+.order-box .info p {
+  font-size: 16px;
+  opacity: 0.7;
+}
+.order-box .empty {
+  text-align: center;
+}
+.order-box .empty a {
+  text-decoration: underline;
+}
+.order-box .buy-button {
+  width: 100%;
+}
+.order-box .message {
+  text-align: center;
+}
+
+.counter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.counter button {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid #cebad1;
+}
+.counter button:hover {
+  background: #cebad1;
+}
+
+.summary {
+  display: flex;
+  justify-content: space-between;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+@media (max-width: 500px) {
+  .order-box {
+    padding: 16px;
+  }
+  .order-box li {
+    flex-wrap: wrap;
+  }
+  .order-box li strong {
+    margin-left: auto;
+  }
+}
+
+.footer-columns {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.footer-columns h3 {
+    margin: 0 0 8px;
+}
+
+.footer-columns p {
+    margin: 4px 0;
+}
+
+.copyright {
+    margin: 25px 0 0;
+    font-size: 16px;
+    opacity: 0.6;
+}
+
+@media (max-width: 768px) {
+    .footer-columns {
+        flex-direction: column;
+    }
+}

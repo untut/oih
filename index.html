@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Флора - собери свой букет</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <button class="burger" type="button" aria-label="Меню">☰</button>
+    <div class="logo">ФЛОРА</div>
+    <nav class="navigation">
+        <a href="#">FLOWERS</a>
+        <a href="#">ABOUT US</a>
+        <a href="#">CONTACT</a>
+    </nav>
+    <a class="cart-button" href="basket.html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-cart preview-icon"><path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18"/><path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25"/><circle cx="18" cy="20" r="2"/><circle cx="8" cy="20" r="2"/></svg> <span class="cart-count">0</span></a>
+</header>
+
+
+<main>
+    <section class="hero">
+        <img src="lilac.png" alt="Ветка сирени">
+        <div class="text">
+            <h1>Каждый бутон -<br>история любви.</h1>
+            <p>Собери свой букет из любимых цветов, а мы соберём его вручную.</p>
+            <a class="button" href="#catalog">Собрать букет -</a>
+        </div>
+    </section>
+
+    <section class="catalog" id="catalog">
+        <h2>Каталог цветов</h2>
+
+        <div class="cards">
+            <article class="card">
+                 <div class="picture">
+                  <img src="rose.webp" alt="Роза">
+                </div>
+                <h3>Роза</h3>
+                <p>200 ₽ за штуку</p>
+                <button class="button add-button" type="button" data-name="Роза" data-price="200">В корзину</button>
+            </article>
+
+            <article class="card">
+                <div class="picture">
+                  <img src="tul.webp" alt="Тюльпан">
+                </div>
+                <h3>Тюльпан</h3>
+                <p>150 ₽ за штуку</p>
+                <button class="button add-button" type="button" data-name="Тюльпан" data-price="150">В корзину</button>
+            </article>
+
+            <article class="card">
+                <div class="picture">
+                  <img src="hri.webp" alt="Хризантемы">
+                </div>
+                <h3>Хризантемы</h3>
+                <p>180 ₽ за штуку</p>
+                <button class="button add-button" type="button" data-name="Подсолнух" data-price="180">В корзину</button>
+            </article>
+
+            <article class="card">
+                <div class="picture">
+                  <img src="rom.png" alt="Ромашки">
+                </div>
+                <h3>Ромашка</h3>
+                <p>100 ₽ за штуку</p>
+                <button class="button add-button" type="button" data-name="Ромашка" data-price="100">В корзину</button>
+            </article>
+
+            <article class="card">
+                <div class="picture">
+                  <img src="pion.webp" alt="Пионы">
+                </div>
+                <h3>Пион</h3>
+                <p>350 ₽ за штуку</p>
+                <button class="button add-button" type="button" data-name="Пион" data-price="350">В корзину</button>
+            </article>
+
+            <article class="card">
+                <div class="picture">
+                   <img src="gips.webp" alt="Гипсофилы">
+                </div>
+                <h3>Гипсофила</h3>
+                <p>50 ₽ за штуку</p>
+                <button class="button add-button" type="button" data-name="Гибискус" data-price="250">В корзину</button>
+            </article>
+
+        </div>
+    </section>
+</main>
+
+<footer class="footer" id="contacts">
+    <div class="footer-columns">
+        <div>
+            <h3>ФЛОРА</h3>
+            <p>Букеты, собранные вручную</p>
+        </div>
+        <div>
+            <h3>Контакты</h3>
+            <p>+7 903 567 8545</p>
+            <p>floraShop@gmail.com</p>
+        </div>
+        <div>
+            <h3>Мы открыты</h3>
+            <p>Ежедневно с 9:00 до 21:00</p>
+        </div>
+    </div>
+    <p class="copyright">© 2026 Флора</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
